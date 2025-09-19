@@ -1,0 +1,62 @@
+.card {
+    border: 2px solid black;
+    height: 200px;
+    background-color:rgb(223, 192, 208)  ;
+    border-radius: 6%;
+     padding: 1%;
+    max-width: 400px;
+    margin: 10px;
+    box-shadow: 0 3px 4px 5px;
+    text-align: center;
+    
+   
+  
+}
+.card1 {
+    border: 2px solid black;
+    height: 200px;
+    background-color:rgb(223, 192, 208)  ;
+    border-radius: 6%;
+    padding: 1%;
+    max-width: 400px;
+    margin: 10px; 
+    box-shadow: 0 3px 4px 5px;
+    text-align: center;
+    
+   
+}
+
+
+
+#Remove {
+    width: 30%;
+    background-color: rgb(172, 221, 215);
+    border: 2px solid rgb(22, 35, 33);
+    border-radius: 30%;
+    font-size: small;
+    margin-top: 30px; 
+    
+}
+.container{
+    /* display: flex; */
+    justify-content: space-evenly;
+    /* max-height: 500px; */
+    
+    
+}
+.box{
+    margin-top:1%;
+    padding: 2%;
+    justify-content: space-evenly;
+
+}
+#Edit {
+    width: 30%;
+    background-color: rgb(172, 221, 215);
+    border: 2px solid rgb(22, 35, 33);
+    border-radius: 30%;
+    font-size:
+    small;
+    margin-top: 30px; 
+    
+}
